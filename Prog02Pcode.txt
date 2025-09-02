@@ -1,0 +1,18 @@
+Prog02Pcode.txt
+Danny Keuning
+Rogram 01 P Code
+9/2/2025
+COSC1030
+
+Goal:	Create a program that takes in two numbers and computes the product of all integers between (and including) those two numbers. 
+
+Step 1:	Create two integer variables and prompt the user for two numbers using the cin function. 
+
+Step 2: Figure out which integer is bigger using an 'if' statement. 
+			
+
+Step 3:	Create a while loop. While the first variable is less than or equal to the second:
+			- multiply the first variable by the first variable + 1
+			- add one to the first variable. 
+
+Step 4:	When the while loop is over, display the 
